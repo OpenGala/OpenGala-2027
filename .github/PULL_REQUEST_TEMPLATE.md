@@ -11,6 +11,7 @@
 
 ## 提交前确认
 
+- [ ] 我有权将本次项目原创贡献按 [MIT](https://github.com/OpenGala/OpenGala-2027/blob/main/LICENSE) 提供，并已按[分项许可说明](https://github.com/OpenGala/OpenGala-2027/blob/main/LICENSING.md)标明第三方材料的来源、使用依据与适用范围。
 - [ ] 已检查预览、链接和文字，未使用表情符号。
 - [ ] 已核对原作者、播放条件、时长和必要的观看提示。
 - [ ] 已关联对应投稿并同步更新顺序、节目数、总时长和修订记录。
