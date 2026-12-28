@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "types": [
+    { "id": "type/music", "name": "音乐" },
+    { "id": "type/dance", "name": "舞蹈" },
+    { "id": "type/comedy", "name": "相声小品" },
+    { "id": "type/story", "name": "短剧与叙事" },
+    { "id": "type/remix", "name": "鬼畜与混剪" },
+    { "id": "type/animation", "name": "动画" },
+    { "id": "type/opera", "name": "戏曲曲艺" },
+    { "id": "type/talent", "name": "魔术杂技与绝活" },
+    { "id": "type/tradition", "name": "传统文化与非遗" },
+    { "id": "type/technology", "name": "科技与创意" },
+    { "id": "type/gaming", "name": "游戏" },
+    { "id": "type/animals", "name": "萌宠与动物" },
+    { "id": "type/life", "name": "美食与生活" },
+    { "id": "type/documentary", "name": "纪实与年度回顾" },
+    { "id": "type/other", "name": "其他" }
+  ],
+  "moods": [
+    { "id": "mood/funny", "name": "搞笑" },
+    { "id": "mood/absurd", "name": "抽象" },
+    { "id": "mood/festive", "name": "喜庆" },
+    { "id": "mood/warm", "name": "温情" },
+    { "id": "mood/nostalgic", "name": "怀旧" },
+    { "id": "mood/energetic", "name": "燃向" },
+    { "id": "mood/relaxing", "name": "治愈" }
+  ]
+}

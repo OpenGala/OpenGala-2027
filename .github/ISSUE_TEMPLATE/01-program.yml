@@ -1,0 +1,173 @@
+name: 推荐节目
+description: 推荐或自荐视频，选择标签，参与共建节目库
+title: '[投稿] '
+labels:
+  - 投稿
+body:
+  - type: markdown
+    attributes:
+      value: |
+        请先搜索已有投稿，每帖只推荐一条作品。同一作品的官方备用链接放在本帖。
+        标签用于官方选片和未来的个性化节目单，不代表已通过审核。
+        [标签说明](https://github.com/OpenGala/OpenGala-2027/blob/main/TAGS.md) · [分项许可](https://github.com/OpenGala/OpenGala-2027/blob/main/LICENSING.md) · [免责声明](https://github.com/OpenGala/OpenGala-2027/blob/main/DISCLAIMER.md)
+  - type: input
+    id: program-title
+    attributes:
+      label: 节目名称
+      placeholder: 原作品标题
+    validations:
+      required: true
+  - type: dropdown
+    id: platform
+    attributes:
+      label: 视频平台
+      options:
+        - 哔哩哔哩
+        - 抖音
+        - YouTube
+        - 快手
+        - 小红书
+        - 微信视频号
+        - 其他平台
+    validations:
+      required: true
+  - type: input
+    id: source-url
+    attributes:
+      label: 原作链接
+      description: 单条视频的原作者或授权发布页，不要填写主页、网盘或播放列表。
+      placeholder: https://...
+    validations:
+      required: true
+  - type: input
+    id: creator
+    attributes:
+      label: 原作者
+      description: 填写原作者名称；发布账号不同时请说明。
+    validations:
+      required: true
+  - type: input
+    id: duration
+    attributes:
+      label: 节目时长
+      description: 填 MM:SS 或 HH:MM:SS；推荐片段时填片段时长，初审会核对。
+      placeholder: '04:18'
+    validations:
+      required: true
+  - type: textarea
+    id: segment-and-alternates
+    attributes:
+      label: 分 P、片段范围与官方备用链接
+      description: 推荐片段时必须写起止时间和具体分 P；无则留空。
+  - type: dropdown
+    id: type-tags
+    attributes:
+      label: 节目类型标签
+      description: 可多选，建议选 1 至 3 项，按作品实际表现形式选择。
+      multiple: true
+      options:
+        - 音乐（type/music）
+        - 舞蹈（type/dance）
+        - 相声小品（type/comedy）
+        - 短剧与叙事（type/story）
+        - 鬼畜与混剪（type/remix）
+        - 动画（type/animation）
+        - 戏曲曲艺（type/opera）
+        - 魔术杂技与绝活（type/talent）
+        - 传统文化与非遗（type/tradition）
+        - 科技与创意（type/technology）
+        - 游戏（type/gaming）
+        - 萌宠与动物（type/animals）
+        - 美食与生活（type/life）
+        - 纪实与年度回顾（type/documentary）
+        - 其他（type/other）
+    validations:
+      required: true
+  - type: dropdown
+    id: mood-tags
+    attributes:
+      label: 节目风格标签
+      description: 可多选，建议选 1 至 3 项。不确定可留空，不要为了曝光全选。
+      multiple: true
+      options:
+        - 搞笑（mood/funny）
+        - 抽象（mood/absurd）
+        - 喜庆（mood/festive）
+        - 温情（mood/warm）
+        - 怀旧（mood/nostalgic）
+        - 燃向（mood/energetic）
+        - 治愈（mood/relaxing）
+  - type: dropdown
+    id: family-viewing
+    attributes:
+      label: 合家欢适配情况
+      description: 这是投稿人的初步判断，不是年龄分级。内容提示仍需如实选择。
+      options:
+        - 未判断，待审核
+        - 建议合家观看，待审核
+        - 建议特定观众观看，请说明
+    validations:
+      required: true
+  - type: dropdown
+    id: content-notices
+    attributes:
+      label: 内容提示
+      description: 可多选。「未发现以上情况」和「未完整观看」不要与其他项混选，初审会复核。
+      multiple: true
+      options:
+        - 强闪光或频闪
+        - 突发高音或惊吓
+        - 粗口或成人话题
+        - 暴力或令人不适的画面
+        - 其他需要提示的内容
+        - 未发现以上情况
+        - 未完整观看，待核实
+    validations:
+      required: true
+  - type: textarea
+    id: access
+    attributes:
+      label: 播放条件与补充提示
+      description: 写明已测试的设备、登录、地区、客户端、字幕或付费情况。未知写未测试；有其他内容提示也写在这里。
+      placeholder: 手机浏览器可直接播放；有中文字幕；电视端未测试。
+    validations:
+      required: true
+  - type: textarea
+    id: reason
+    attributes:
+      label: 推荐理由
+      description: 哪个瞬间打动了你？适合和谁一起看？选择「其他」类型时请说明实际类型。
+    validations:
+      required: true
+  - type: input
+    id: work-license
+    attributes:
+      label: 原作许可及声明链接
+      description: 仅填写权利人明确声明的许可；未知请写「未见明确许可」，不要推定 MIT。
+    validations:
+      required: true
+  - type: dropdown
+    id: relationship
+    attributes:
+      label: 与作品的关系
+      options:
+        - 普通观众
+        - 本人创作
+        - 参与制作
+        - 受托推广或其他利益关系（请补充说明）
+    validations:
+      required: true
+  - type: textarea
+    id: relationship-detail
+    attributes:
+      label: 关系补充说明
+      description: 有利益关系时请说明具体关系。
+  - type: checkboxes
+    id: consent
+    attributes:
+      label: 投稿确认
+      options:
+        - label: 我已搜索重复投稿，提供的是原作或授权发布链接，并会如实填写未知和未测试情况。
+          required: true
+        - label: 我有权提供推荐语，同意项目为审片、编排、发布和维护节目单，免费、非独占地展示、摘编并随节目单分发这些文字，保留投稿来源；此同意不授权视频作品，也不将推荐语改为 MIT 许可。
+          required: true

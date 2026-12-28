@@ -2,9 +2,9 @@
 
 **「这不比春晚好看？」**
 
-下次刷到让你冒出这句话的视频，记得把链接发来。我们想把散落在哔哩哔哩、抖音、YouTube 等平台上的好节目，编成一台除夕夜可以从头看到尾的晚会。
+下次刷到让你冒出这句话的视频，记得把链接发来。我们想把散落在哔哩哔哩、抖音、YouTube 等平台上的好节目，整理成人人都能选片的节目库：共同编排一版官方春晚，也让每个人都能拥有符合自己口味的晚会。
 
-[推荐一个节目](https://github.com/OpenGala/OpenGala-2027/issues/new?template=01-program.md) · [浏览候选节目并投票](https://github.com/OpenGala/OpenGala-2027/issues?q=is%3Aissue+is%3Aopen+label%3A候选) · [查看节目单](PROGRAM.md) · [报告问题](https://github.com/OpenGala/OpenGala-2027/issues/new?template=02-feedback.md)
+[推荐一个节目](https://github.com/OpenGala/OpenGala-2027/issues/new?template=01-program.yml) · [浏览候选节目并投票](https://github.com/OpenGala/OpenGala-2027/issues?q=is%3Aissue+is%3Aopen+label%3A候选) · [查看官方节目单](PROGRAM.md) · [标签与个人选片](TAGS.md) · [报告问题](https://github.com/OpenGala/OpenGala-2027/issues/new?template=02-feedback.md)
 
 ## 除夕夜怎么看
 
@@ -13,6 +13,15 @@
 打开[节目单](PROGRAM.md)，按顺序点击节目名，到原平台观看。看完回到节目单，继续下一场。每条节目都会标明时长、平台和已知观看限制，方便你提前挑选。浏览公开节目单无需 GitHub 账号，播放条件以原平台为准。
 
 这是网友自发编排的点播清单，不是同步直播，也与任何电视台或视频平台没有隶属关系。
+
+## 一份节目库，多种春晚
+
+- **官方版**：社区推荐和投票，维护者综合节奏、时长与题材编排。
+- **个人版**：计划支持按类型、风格、可用时间和观看限制，从全部已审核节目中生成专属节目单，而不局限于官方入选作品。
+
+投稿时就可以多选标签，例如「音乐 + 传统文化与非遗 + 喜庆」。后续想看「一小时喜庆的音乐或舞蹈」，便有统一的数据可筛选。合家欢判断、强闪光等内容提示和播放门槛单独记录，不用兴趣标签代替安全与可用性筛选。
+
+目前已提供标签投稿表单和人工审核流程，**个性化生成器尚未上线**。详见[标签说明与匹配约定](TAGS.md)。
 
 ## 想让什么节目上春晚？
 
@@ -23,7 +32,7 @@
 ### 推荐节目
 
 1. 在[全部投稿](https://github.com/OpenGala/OpenGala-2027/issues?q=is%3Aissue+label%3A投稿)里搜视频编号、标题或作者，已有人推荐就去原帖支持。
-2. [填写投稿 Issue](https://github.com/OpenGala/OpenGala-2027/issues/new?template=01-program.md)，一帖一条视频。填写原作链接、作者、时长和推荐理由，注明观看限制及与作者的关系。
+2. [填写投稿表单](https://github.com/OpenGala/OpenGala-2027/issues/new?template=01-program.yml)，一帖一条视频。填写原作链接、作者、时长和推荐理由，多选节目类型及风格标签，注明观看限制及与作者的关系。
 3. 等待初审。如需补充，直接编辑原帖并留言。**不需要写代码、上传视频或提交 PR。**
 
 ### 参与选片
@@ -52,6 +61,7 @@
 
 - [贡献指南](CONTRIBUTING.md)：投稿示例、节目单格式、PR 检查项。
 - [选片与社区规则](GOVERNANCE.md)：审核、计票、回避、复核和撤下流程。
+- [标签与个性化节目单](TAGS.md)：标签词表、复核规则、已审核节目池及后续生成逻辑。
 - [纠错与撤下入口](https://github.com/OpenGala/OpenGala-2027/issues/new?template=02-feedback.md)：链接失效、署名有误、内容提示遗漏或权利人要求撤下，都可以在这里提出。
 
 ## 许可证与免责声明
